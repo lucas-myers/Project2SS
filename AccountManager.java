@@ -13,7 +13,7 @@ public class AccountManager {
     private static final String HASH_FILE = DATA_FOLDER + "/passwords_hash.txt";
     private static final String SALTED_FILE = DATA_FOLDER + "/passwords_salted.txt";
 
-    private static final int MAX_PASSWORD_LENGTH = 4;
+    private static final int MAX_PASSWORD_LENGTH = 15;
 
     public AccountManager() {
         createFilesIfNeeded();
